@@ -1,0 +1,15 @@
+{
+  "yyyymm": "2026-11",
+  "total": 42,
+  "quota": 60000,
+  "details": [
+    {
+      "path": "/v1/domains",
+      "total": 40
+    },
+    {
+      "path": "/v2/domains/usage/{yyyymm}",
+      "total": 2
+    }
+  ]
+}

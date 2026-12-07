@@ -1,0 +1,47 @@
+# Copyright 2026 Machani Group
+# SPDX-License-Identifier: Apache-2.0
+# cargo deny check: licences, advisories, bans and sources.
+
+[graph]
+all-features = true
+
+[advisories]
+version = 2
+yanked = "deny"
+ignore = [
+    # chrono is marked unmaintained (not a vulnerability). The generated types
+    # use it for date-time fields; replacing it is a follow-up.
+    { id = "RUSTSEC-2026-0543", reason = "unmaintained, no known vulnerability; generated date-time types use it" },
+]
+
+[licenses]
+version = 2
+confidence-threshold = 0.9
+allow = [
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "MIT",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Unicode-3.0",
+    "Zlib",
+    "CDLA-Permissive-2.0",
+]
+# progenitor is MPL-2.0: file-level copyleft. Using it unmodified, as a
+# dependency, is accepted; it is allowed per crate, not for everything.
+exceptions = [
+    { allow = ["MPL-2.0"], crate = "progenitor-client" },
+]
+
+[licenses.private]
+ignore = true
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+allow-wildcard-paths = true
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

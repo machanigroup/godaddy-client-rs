@@ -1,0 +1,57 @@
+[
+  {
+    "domainId": 1000001,
+    "domain": "example.com",
+    "status": "ACTIVE",
+    "expirationProtected": false,
+    "holdRegistrar": false,
+    "locked": true,
+    "privacy": false,
+    "renewAuto": true,
+    "renewDeadline": "2027-01-01T00:00:00.000Z",
+    "transferProtected": false,
+    "createdAt": "2020-01-01T00:00:00.000Z",
+    "expires": "2026-12-31T00:00:00.000Z",
+    "nameServers": [
+      "ns1.example.net",
+      "ns2.example.net"
+    ],
+    "contactRegistrant": {
+      "nameFirst": "Example",
+      "nameLast": "Registrant",
+      "email": "hostmaster@example.com",
+      "phone": "+1.5555550100",
+      "addressMailing": {
+        "address1": "1 Example Street",
+        "city": "Example City",
+        "state": "CA",
+        "postalCode": "90000",
+        "country": "US"
+      }
+    }
+  },
+  {
+    "domainId": 1000002,
+    "domain": "example.org",
+    "status": "ACTIVE",
+    "expirationProtected": false,
+    "holdRegistrar": false,
+    "locked": false,
+    "renewAuto": false,
+    "renewDeadline": "2027-02-01T00:00:00.000Z",
+    "createdAt": "2021-01-01T00:00:00.000Z",
+    "contactRegistrant": {
+      "nameFirst": "Example",
+      "nameLast": "Registrant",
+      "email": "hostmaster@example.com",
+      "phone": "+1.5555550100",
+      "addressMailing": {
+        "address1": "1 Example Street",
+        "city": "Example City",
+        "state": "CA",
+        "postalCode": "90000",
+        "country": "US"
+      }
+    }
+  }
+]

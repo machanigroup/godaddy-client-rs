@@ -1,0 +1,22 @@
+# Copyright 2026 Machani Group
+# SPDX-License-Identifier: Apache-2.0
+# May not run while Actions billing is off; the local `just ci` is the gate.
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.100.1
+        with:
+          components: rustfmt, clippy
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: just,cargo-deny
+      - run: just ci

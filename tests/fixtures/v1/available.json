@@ -1,0 +1,8 @@
+{
+  "domain": "example.net",
+  "available": false,
+  "definitive": true,
+  "price": 11990000,
+  "currency": "USD",
+  "period": 1
+}

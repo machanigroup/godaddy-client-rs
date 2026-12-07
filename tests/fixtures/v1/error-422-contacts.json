@@ -1,0 +1,14 @@
+{
+  "code": "INVALID_BODY",
+  "message": "Request body doesn't fulfill schema",
+  "fields": [
+    {
+      "path": "contactRegistrant.email",
+      "code": "INVALID_EMAIL",
+      "message": "Email is not valid",
+      "domains": [
+        "example.com"
+      ]
+    }
+  ]
+}
