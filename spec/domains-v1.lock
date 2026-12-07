@@ -1,0 +1,11 @@
+# Copyright 2026 Machani Group
+# SPDX-License-Identifier: Apache-2.0
+# The pinned GoDaddy description that spec/domains-v1.json is cut from.
+# just regenerate downloads it and refuses it unless the SHA-256 matches.
+# The original is not committed: it carries no licence statement.
+url = "https://developer.godaddy.com/openapi/domains-v1.json"
+sha256 = "3d09fb52e7731fa57ba60daabf2ba09613310638024a61bc0e7a2f77df0fe7cd"
+fetched = "2026-12-07"
+openapi = "3.1.1"
+operations = 23
+kept = 23

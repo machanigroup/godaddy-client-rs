@@ -1,0 +1,4 @@
+{
+  "code": "UNABLE_TO_AUTHENTICATE",
+  "message": "Unauthorized : Could not authenticate API key/secret"
+}

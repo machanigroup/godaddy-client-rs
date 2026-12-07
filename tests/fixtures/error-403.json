@@ -1,0 +1,4 @@
+{
+  "code": "ACCESS_DENIED",
+  "message": "Authenticated user is not allowed access"
+}

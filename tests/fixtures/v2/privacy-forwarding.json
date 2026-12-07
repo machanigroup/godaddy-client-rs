@@ -1,0 +1,5 @@
+{
+  "privateEmail": "private@example.com",
+  "forwardingEmail": "hostmaster@example.com",
+  "emailPreference": "EMAIL_SEND_ALL"
+}

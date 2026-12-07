@@ -1,0 +1,53 @@
+# Copyright 2026 Machani Group
+# SPDX-License-Identifier: Apache-2.0
+[workspace]
+members = [".", "xtask"]
+resolver = "3"
+
+[package]
+name = "godaddy-client"
+description = "A typed Rust client for the GoDaddy Domains REST API (v1 and v2), generated with progenitor."
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "Apache-2.0"
+repository = "https://github.com/machanigroup/godaddy-client-rs"
+authors = ["Machani Group"]
+keywords = ["godaddy", "domains", "dns", "api", "client"]
+categories = ["api-bindings", "web-programming::http-client"]
+readme = "README.md"
+# Installed as a git dependency with a tag; not published to crates.io.
+publish = false
+include = ["src/**", "spec/**", "Cargo.toml", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[lib]
+name = "godaddy_client"
+
+[features]
+default = ["v1", "v2"]
+# The Domains API v1 (/v1/domains...).
+v1 = []
+# The Domains API v2 (/v2/customers/{customerId}/domains... and /v2/domains/usage).
+v2 = []
+
+[dependencies]
+# The runtime the generated code calls. MPL-2.0: file-level copyleft, an
+# accepted per-crate exception in deny.toml. The generator itself (progenitor)
+# is only used by xtask, never by this crate.
+progenitor-client = "0.17"
+reqwest = { version = "0.13", default-features = false, features = ["json", "query", "rustls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# What the generated code names.
+bytes = "1"
+chrono = { version = "0.4", default-features = false, features = ["serde", "std"] }
+futures-core = "0.3"
+regress = "0.12"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+wiremock = "0.6"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"

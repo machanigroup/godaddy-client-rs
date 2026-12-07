@@ -1,0 +1,18 @@
+{
+  "domains": [
+    {
+      "domain": "example.net",
+      "available": false,
+      "definitive": true
+    }
+  ],
+  "errors": [
+    {
+      "domain": "invalid..example",
+      "code": "INVALID_DOMAIN",
+      "message": "The domain name is not valid",
+      "status": 422,
+      "path": "domains[1]"
+    }
+  ]
+}
